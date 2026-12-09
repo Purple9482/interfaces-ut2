@@ -171,7 +171,8 @@ class _PantallaListaState extends State<PantallaLista> {
 
     return Scaffold(
       appBar: AppBar(title: const Text('Lista por voz')),
-      body: Padding(
+      body: SafeArea(
+        child: Padding(
         padding: const EdgeInsets.all(16),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -254,6 +255,7 @@ class _PantallaListaState extends State<PantallaLista> {
             ),
           ],
         ),
+      ),
       ),
     );
   }
